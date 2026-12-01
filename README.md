@@ -13,4 +13,4 @@ Full-stack developer working with the MEAN stack and React. I build web apps end
 
 ## Tech
 
-JavaScript, TypeScript, Node.js, Express, Angular, React, MongoDB, PostgreSQL, SQLite, Python, Docker, GitHub Actions
+JavaScript, TypeScript, Node.js, Express, Angular, React, MongoDB, PostgreSQL, Python, Docker
